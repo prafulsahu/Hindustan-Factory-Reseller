@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <!-- Title -->
+    <TextView
+        android:text="Add Your Review"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="12dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" />
+
+    <!-- RatingBar -->
+    <RatingBar
+        android:id="@+id/ratingBar"
+        android:numStars="5"
+        android:stepSize="1.0"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content" />
+
+    <!-- Title -->
+    <EditText
+        android:id="@+id/etTitle"
+        android:hint="Title (e.g., Great Product)"
+        android:layout_marginTop="12dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" />
+
+    <!-- Review -->
+    <EditText
+        android:id="@+id/etReview"
+        android:hint="Write your review here..."
+        android:minLines="4"
+        android:gravity="top"
+        android:layout_marginTop="8dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" />
+
+    <!-- Image Upload Section -->
+    <LinearLayout
+        android:id="@+id/layoutImages"
+        android:orientation="horizontal"
+        android:layout_marginTop="12dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/rvImages"
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:layout_height="80dp" />
+
+        <ImageButton
+            android:id="@+id/btnAddImage"
+            android:src="@drawable/add_photo_alternate_24px"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:layout_width="60dp"
+            android:layout_height="60dp"
+            android:contentDescription="Add Image"
+            android:padding="10dp"
+            app:tint="@color/black" />
+    </LinearLayout>
+
+    <!-- Submit -->
+    <Button
+        android:id="@+id/btnSubmit"
+        android:text="Submit Review"
+        android:layout_marginTop="16dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" />
+
+</LinearLayout>

@@ -1,0 +1,40 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:gravity="center_vertical"
+    android:layout_marginBottom="6dp">
+
+    <TextView
+        android:id="@+id/tvStar"
+        android:layout_width="36dp"
+        android:layout_height="wrap_content"
+        android:text="5"
+        android:gravity="center"
+        android:textSize="14sp"
+        android:textColor="@color/gray_600" />
+
+    <View
+        android:layout_width="8dp"
+        android:layout_height="wrap_content" />
+
+    <ProgressBar
+        android:id="@+id/progressBar"
+        style="@android:style/Widget.ProgressBar.Horizontal"
+        android:layout_width="0dp"
+        android:layout_weight="1"
+        android:layout_height="8dp"
+        android:progress="60"
+        android:indeterminate="false"
+        android:progressTint="@color/yellow_500"
+        android:backgroundTint="@color/gray_600" />
+
+    <TextView
+        android:id="@+id/tvCount"
+        android:layout_marginStart="8dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="1200"
+        android:textSize="13sp"
+        android:textColor="@color/gray_600" />
+</LinearLayout>

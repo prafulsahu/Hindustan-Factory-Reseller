@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="app_color">#22002D</color>
+<!--    <color name="saffron">#FE5722</color>-->
+    <color name="text_grey">#6E6E6E</color>
+    <color name="heading_grey">#898989</color>
+    <color name="maroon">#dddddd</color>
+    <color name="light_black">#222222</color>
+    <color name="grey_f9">#EBEAEA</color>
+    <color name="icon_color">#000000</color> <!-- Black for light mode -->
+    <color name="hint_color">#808080</color>   <!-- Gray hint -->
+    <color name="gray_600">#AEACAC</color>
+    <color name="gray_900">#FFAEACAC</color>
+    <color name="edittext_hint">#B9BDC1</color>
+
+    <color name="green_500">#4CAF50</color>
+    <color name="green_400">#66BB6A</color>
+    <color name="yellow_500">#FFC107</color>
+    <color name="orange_400">#FFB74D</color>
+    <color name="red_400">#EF5350</color>
+    <color name="greycolor">#626260</color>
+
+</resources>

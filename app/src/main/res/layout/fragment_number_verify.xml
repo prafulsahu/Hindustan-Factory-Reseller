@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/app_color"
+    android:gravity="center"
+    android:orientation="vertical"
+    tools:context=".ui.auth.NumberVerifyFragment">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="-60dp"
+        android:layout_marginBottom="30dp"
+        android:fontFamily="@font/roboto_bold"
+        android:letterSpacing="0.2"
+        android:src="@drawable/hindustan"
+        android:text="HINDUSTAN \n FACTORY"
+        android:textAlignment="center"
+        android:textColor="@color/white"
+        android:textSize="28sp" />
+
+    <androidx.cardview.widget.CardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="16dp"
+        app:cardBackgroundColor="@color/white"
+        app:cardCornerRadius="16dp">
+
+        <LinearLayout
+            android:id="@+id/contentContainer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="20dp">
+
+
+            <!-- Subtext -->
+            <TextView
+                android:id="@+id/textViewMaskMobile"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="40dp"
+                android:fontFamily="@font/roboto_regular"
+                android:text="6 digit OTP sent to XXXXXX8374"
+                android:textColor="@android:color/darker_gray"
+                android:textSize="14sp" />
+
+            <!-- Label -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:fontFamily="@font/roboto_regular"
+                android:text="Enter OTP here"
+                android:textColor="@color/light_black"
+                android:textSize="14sp" />
+
+            <!-- OTP Fields -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:gravity="center"
+                android:orientation="horizontal"
+                android:weightSum="6">
+
+                <EditText
+                    android:id="@+id/otp1"
+                    style="@style/OtpEditTextStyle"
+                    android:layout_weight="1" />
+
+                <EditText
+                    android:id="@+id/otp2"
+                    style="@style/OtpEditTextStyle"
+                    android:layout_weight="1" />
+
+                <EditText
+                    android:id="@+id/otp3"
+                    style="@style/OtpEditTextStyle"
+                    android:layout_weight="1" />
+
+                <EditText
+                    android:id="@+id/otp4"
+                    style="@style/OtpEditTextStyle"
+                    android:layout_weight="1" />
+
+                <EditText
+                    android:id="@+id/otp5"
+                    style="@style/OtpEditTextStyle"
+                    android:layout_weight="1" />
+
+                <EditText
+                    android:id="@+id/otp6"
+                    style="@style/OtpEditTextStyle"
+                    android:layout_weight="1" />
+            </LinearLayout>
+
+            <!-- Resend OTP -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="50dp"
+                android:gravity="center"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="OTP not Received?"
+                    android:textColor="@color/text_grey"
+                    android:textSize="14sp" />
+
+                <TextView
+                    android:id="@+id/textResendOtp"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text=" Resend OTP"
+                    android:textColor="@color/app_color"
+                    android:textSize="14sp" />
+            </LinearLayout>
+
+
+            <!-- Verify OTP Button -->
+            <Button
+                android:id="@+id/verifyOtpButton"
+                android:layout_width="140dp"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:layout_marginTop="20dp"
+                android:background="@drawable/button_filled"
+                android:padding="12dp"
+                android:text="Verify OTP"
+                android:textColor="@android:color/white" />
+
+        </LinearLayout>
+    </androidx.cardview.widget.CardView>
+
+</LinearLayout>

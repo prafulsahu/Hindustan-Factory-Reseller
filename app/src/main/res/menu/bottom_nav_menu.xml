@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/homeFragment"
+        android:icon="@drawable/nav_home_icon"
+        android:title="Home" />
+
+<!--    <item-->
+<!--        android:id="@+id/categoryFragment"-->
+<!--        android:icon="@drawable/nav_category_icon"-->
+<!--        android:title="Category" /> -->
+    <item
+        android:id="@+id/categoriesFragment"
+        android:icon="@drawable/nav_category_icon"
+        android:title="Category" />
+
+    <item
+        android:id="@+id/shortsFragment"
+        android:icon="@drawable/nav_shorts_icon"
+        android:title="Shorts" />
+
+    <item
+        android:id="@+id/cartFragment"
+        android:icon="@drawable/nav_cart_icon"
+        android:title="Carts" />
+
+    <item
+        android:id="@+id/profileFragment"
+        android:icon="@drawable/nav_profile_icon"
+        android:title="Profile" />
+</menu>

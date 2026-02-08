@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">HindustanFactory</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="no_product_found">No Product Found</string>
+    <string name="check_network">No Internet Connection!</string>
+    <string name="help_support"><![CDATA[Help & Support]]></string>
+    <string name="thumbnail_desc">thumbnail</string>
+    <string name="tops_tunics"><![CDATA[Tops & Tunics]]></string>
+    <string name="secured_payment">Secure Payment</string>
+    <string name="trusted_platform">100% Trusted Platform</string>
+    <string name="delivery_all_india">Delivery all over India</string>
+    <string name="write_review">Write Review</string>
+    <string name="edit_profile_picture">Edit Profile Picture</string>
+</resources>

@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/home_nav_graph.xml"
+    app:startDestination="@id/homeFragment">
+
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="com.socialseller.hfreseller.ui.home.HomeFragment"
+        android:label="fragment_home"
+        tools:layout="@layout/fragment_home" >
+        <action
+            android:id="@+id/action_homeFragment_to_productDetailsFragment"
+            app:destination="@id/productDetailsFragment" />
+        <action
+            android:id="@+id/action_homeFragment_to_categoryProductFragment"
+            app:destination="@id/categoryProductFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/categoryFragment"
+        android:name="com.socialseller.hfreseller.ui.category.CategoryFragment"
+        android:label="fragment_category"
+        tools:layout="@layout/fragment_category" >
+        <action
+            android:id="@+id/action_categoryFragment_to_categoryProductFragment"
+            app:destination="@id/categoryProductFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/shortsFragment"
+        android:name="com.socialseller.hfreseller.ui.shorts.ShortsFragment"
+        android:label="fragment_shorts"
+        tools:layout="@layout/fragment_shorts" >
+        <action
+            android:id="@+id/action_shortsFragment_to_productDetailsFragment"
+            app:destination="@id/productDetailsFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/cartFragment"
+        android:name="com.socialseller.hfreseller.ui.carts.CartFragment"
+        android:label="fragment_cart"
+        tools:layout="@layout/fragment_cart" />
+    <fragment
+        android:id="@+id/profileFragment"
+        android:name="com.socialseller.hfreseller.ui.profile.ProfileFragment"
+        android:label="fragment_profile"
+        tools:layout="@layout/fragment_profile" />
+    <fragment
+        android:id="@+id/categoryProductFragment"
+        android:name="com.socialseller.hfreseller.ui.categoryproduct.CategoryProductFragment"
+        android:label="fragment_category_product"
+        tools:layout="@layout/fragment_category_product">
+        <argument
+            android:name="category"
+            app:argType="string" />
+        <argument
+            android:name="categoryId"
+            app:argType="integer" />
+        <argument
+            android:name="isCategory"
+            app:argType="boolean" />
+        <action
+            android:id="@+id/action_categoryProductFragment_to_productDetailsFragment"
+            app:destination="@id/productDetailsFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/productDetailsFragment"
+        android:name="com.socialseller.hfreseller.ui.productdetails.ProductDetailsFragment"
+        android:label="fragment_product_details"
+        tools:layout="@layout/fragment_product_details">
+        <argument
+            android:name="productId"
+            app:argType="integer" />
+        <action
+            android:id="@+id/action_productDetailsFragment_to_buyProductFragment"
+            app:destination="@id/buyProductFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/addressFragment"
+        android:name="com.socialseller.hfreseller.ui.address.AddressFragment"
+        android:label="fragment_address"
+        tools:layout="@layout/fragment_address" />
+    <fragment
+        android:id="@+id/myOrderFragment"
+        android:name="com.socialseller.hfreseller.ui.myorder.MyOrderFragment"
+        android:label="fragment_my_order"
+        tools:layout="@layout/fragment_my_order" >
+        <action
+            android:id="@+id/action_myOrderFragment_to_orderProductDetailsFragment"
+            app:destination="@id/orderProductDetailsFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/coursesFragment"
+        android:name="com.socialseller.hfreseller.ui.courses.CoursesFragment"
+        android:label="fragment_courses"
+        tools:layout="@layout/fragment_courses" />
+    <fragment
+        android:id="@+id/wishListFragment"
+        android:name="com.socialseller.hfreseller.ui.wishlist.WishListFragment"
+        android:label="fragment_wish_list"
+        tools:layout="@layout/fragment_wish_list" >
+        <action
+            android:id="@+id/action_wishListFragment_to_productDetailsFragment"
+            app:destination="@id/productDetailsFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/savedAddressFragment"
+        android:name="com.socialseller.hfreseller.ui.address.SavedAddressFragment"
+        android:label="fragment_saved_address"
+        tools:layout="@layout/fragment_saved_address" />
+    <fragment
+        android:id="@+id/servicesFragment"
+        android:name="com.socialseller.hfreseller.ui.services.ServicesFragment"
+        android:label="fragment_services"
+        tools:layout="@layout/fragment_services" />
+    <fragment
+        android:id="@+id/noInternetFragment"
+        android:name="com.socialseller.hfreseller.ui.nointernet.NoInternetFragment"
+        android:label="fragment_no_internet"
+        tools:layout="@layout/fragment_no_internet" />
+    <fragment
+        android:id="@+id/orderProductDetailsFragment"
+        android:name="com.socialseller.hfreseller.ui.orderedproductdetails.OrderProductDetailsFragment"
+        android:label="fragment_order_product_details"
+        tools:layout="@layout/fragment_order_product_details">
+        <argument
+            android:name="orderId"
+            app:argType="integer" />
+    </fragment>
+    <fragment
+        android:id="@+id/helpAndSupportFragment"
+        android:name="com.socialseller.hfreseller.ui.helpandsupport.HelpAndSupportFragment"
+        android:label="fragment_help_and_support"
+        tools:layout="@layout/fragment_help_and_support" />
+    <fragment
+        android:id="@+id/searchFragment"
+        android:name="com.socialseller.hfreseller.ui.search.SearchFragment"
+        android:label="fragment_search"
+        tools:layout="@layout/fragment_search" />
+    <fragment
+        android:id="@+id/categoriesFragment"
+        android:name="com.socialseller.hfreseller.ui.category.CategoriesFragment"
+        android:label="fragment_categories"
+        tools:layout="@layout/fragment_categories" >
+        <action
+            android:id="@+id/action_categoriesFragment_to_categoryProductFragment"
+            app:destination="@id/categoryProductFragment" />
+    </fragment>
+<!--    <fragment-->
+<!--        android:id="@+id/subcategoryProductFragment"-->
+<!--        android:name="com.socialseller.hfreseller.ui.subcategoryproduct.SubcategoryProductFragment"-->
+<!--        android:label="fragment_subcategory_product"-->
+<!--        tools:layout="@layout/fragment_subcategory_product" />-->
+    <fragment
+        android:id="@+id/profileInfoFragment"
+        android:name="com.socialseller.hfreseller.ui.profile.ProfileInfoFragment"
+        android:label="fragment_profile_info"
+        tools:layout="@layout/fragment_profile_info" />
+    <fragment
+        android:id="@+id/buyProductFragment"
+        android:name="com.socialseller.hfreseller.ui.buyproduct.BuyProductFragment"
+        android:label="fragment_buy_product"
+        tools:layout="@layout/fragment_buy_product">
+        <argument android:name="productId" app:argType="integer" />
+        <argument android:name="variantId" app:argType="integer" />
+        <argument android:name="productName" app:argType="string" />
+        <argument android:name="variantName" app:argType="string" />
+        <argument android:name="importPrice" app:argType="string" />
+        <argument android:name="imageUrl" app:argType="string" />
+        <argument android:name="selectedSize" app:argType="string" />
+    </fragment>
+
+</navigation>

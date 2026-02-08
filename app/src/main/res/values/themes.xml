@@ -1,0 +1,14 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.HindustanFactory" parent="Theme.Material3.Light.NoActionBar">
+        <!-- Customize your light theme here. -->
+         <item name="colorPrimary">@color/app_color</item>
+
+    </style>
+
+    <style name="Theme.HindustanFactory" parent="Base.Theme.HindustanFactory" />
+
+    <style name="ShapeAppearanceOverlay.App.CornerSize50PercentAll" parent="">
+        <item name="cornerSize">50%</item>
+    </style>
+</resources>

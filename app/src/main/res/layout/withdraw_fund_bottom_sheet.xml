@@ -1,0 +1,158 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@color/white"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <!-- Top handle -->
+    <View
+        android:layout_width="40dp"
+        android:layout_height="4dp"
+        android:layout_gravity="center"
+        android:background="@drawable/bottom_sheet_handle"
+        android:layout_marginBottom="12dp" />
+
+    <!-- Chips -->
+    <com.google.android.material.chip.ChipGroup
+        android:id="@+id/chipGroup"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:singleSelection="true"
+        android:gravity="center"
+        app:chipSpacing="8dp">
+
+        <com.google.android.material.chip.Chip
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:id="@+id/chipUpiId"
+            style="@style/CustomChoiceChip"
+            android:text="UPI Id" />
+
+        <com.google.android.material.chip.Chip
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:id="@+id/chipBankDetails"
+            style="@style/CustomChoiceChip"
+            android:text="Bank Details" />
+    </com.google.android.material.chip.ChipGroup>
+
+    <EditText
+        android:layout_marginTop="12dp"
+        android:id="@+id/etUserName"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/roboto_regular"
+        android:textColor="@color/black"
+        android:background="@drawable/rounded_edittext"
+        android:hint="Enter name"
+        android:textColorHint="@color/heading_grey"
+        android:padding="12dp"
+        android:textSize="16sp"/>
+
+    <EditText
+        android:layout_marginTop="12dp"
+        android:id="@+id/etAmount"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/roboto_regular"
+        android:textColor="@color/black"
+        android:background="@drawable/rounded_edittext"
+        android:hint="Minimum amount - 500"
+        android:textColorHint="@color/heading_grey"
+        android:padding="12dp"
+        android:textSize="16sp"/>
+
+
+    <EditText
+        android:layout_marginTop="12dp"
+        android:id="@+id/etUpiId"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/roboto_regular"
+        android:textColor="@color/black"
+        android:background="@drawable/rounded_edittext"
+        android:hint="example@upi"
+        android:textColorHint="@color/heading_grey"
+        android:padding="12dp"
+        android:textSize="16sp"/>
+
+
+    <!-- Bank Details Layout -->
+    <LinearLayout
+        android:id="@+id/layoutBank"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingTop="24dp"
+        android:visibility="gone">
+
+        <EditText
+            android:id="@+id/etAccountName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/roboto_regular"
+            android:textColor="@color/black"
+            android:background="@drawable/rounded_edittext"
+            android:hint="Account Holder Name"
+            android:textColorHint="@color/heading_grey"
+            android:padding="12dp"
+            android:textSize="16sp"/>
+
+        <EditText
+            android:id="@+id/etAccountNumber"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Account Number"
+            android:inputType="number"
+            android:background="@drawable/rounded_edittext"
+            android:fontFamily="@font/roboto_regular"
+            android:textColor="@color/black"
+            android:textColorHint="@color/heading_grey"
+            android:layout_marginTop="12dp"
+            android:padding="12dp"
+            android:textSize="16sp"/>
+        <EditText
+            android:id="@+id/etBankName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Bank Name"
+            android:inputType="text"
+            android:background="@drawable/rounded_edittext"
+            android:fontFamily="@font/roboto_regular"
+            android:textColor="@color/black"
+            android:textColorHint="@color/heading_grey"
+            android:layout_marginTop="12dp"
+            android:padding="12dp"
+            android:textSize="16sp"/>
+
+        <EditText
+            android:id="@+id/etIfsc"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="IFSC Code"
+            android:inputType="textCapCharacters"
+            android:fontFamily="@font/roboto_regular"
+            android:background="@drawable/rounded_edittext"
+            android:textColor="@color/black"
+            android:layout_marginTop="12dp"
+            android:textColorHint="@color/heading_grey"
+            android:padding="12dp"
+            android:textSize="16sp"/>
+    </LinearLayout>
+    <!-- Upload File Section -->
+
+
+    <!-- Upload button (hidden initially) -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/buttonRequest"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Request"
+        android:textAllCaps="false"
+        android:layout_marginTop="12dp"
+        android:visibility="visible"
+        android:backgroundTint="?attr/colorPrimary"
+        android:textColor="@android:color/white"/>
+</LinearLayout>

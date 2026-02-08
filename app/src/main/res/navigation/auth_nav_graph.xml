@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/auth_nav_graph.xml"
+    app:startDestination="@id/enterNumberFragment">
+
+    <fragment
+        android:id="@+id/enterNumberFragment"
+        android:name="com.socialseller.hfreseller.ui.auth.EnterNumberFragment"
+        android:label="fragment_enter_number"
+        tools:layout="@layout/fragment_enter_number" >
+        <action
+            android:id="@+id/action_enterNumberFragment_to_numberVerifyFragment"
+            app:destination="@id/numberVerifyFragment" />
+        <action
+            android:id="@+id/action_enterNumberFragment_to_signUpFragment"
+            app:destination="@id/signUpFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/numberVerifyFragment"
+        android:name="com.socialseller.hfreseller.ui.auth.NumberVerifyFragment"
+        android:label="fragment_number_verify"
+        tools:layout="@layout/fragment_number_verify" >
+        <argument
+            android:name="phoneNumber"
+            app:argType="string" />
+    </fragment>
+    <fragment
+        android:id="@+id/signUpFragment"
+        android:name="com.socialseller.hfreseller.ui.auth.SignUpFragment"
+        android:label="fragment_sign_up"
+        tools:layout="@layout/fragment_sign_up" />
+</navigation>
